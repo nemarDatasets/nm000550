@@ -1,0 +1,13 @@
+{
+  "TaskName": "session",
+  "SamplingFrequency": 0.25,
+  "NIRSChannelCount": 2,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 880.0,
+  "Manufacturer": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

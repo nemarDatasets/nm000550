@@ -1,0 +1,5 @@
+1.0.0 2026-11-28
+  - Rows converted to SNIRF; values unchanged.
+  - Time is built from the row order and the sampling rate stated in the paper ('measurements were recorded at a frequency of 0.25 Hz'); the source's time column is not used because, as exported, it advances 96 s per row and wraps at midnight.
+  - The date column, the time column and the 'file' and 'folder' columns are not copied.
+  - Sheet 'Data' (per-phase summary values) is not converted; it is derived from the same recordings.

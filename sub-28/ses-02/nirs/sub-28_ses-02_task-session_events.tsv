@@ -1,0 +1,11 @@
+onset	duration	trial_type
+128.0	0.0	marker
+128.0	116.0	phase_a
+300.0	0.0	marker
+300.0	116.0	phase_b
+456.0	0.0	marker
+456.0	116.0	phase_c
+596.0	0.0	marker
+596.0	116.0	phase_d
+784.0	0.0	marker
+784.0	116.0	phase_e

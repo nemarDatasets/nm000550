@@ -1,0 +1,7 @@
+filename	acq_time	condition	dog	upstream_session_number
+ses-01/nirs/sub-23_ses-01_task-session_nirs.snirf	n/a	AAT	1	103
+ses-02/nirs/sub-23_ses-02_task-session_nirs.snirf	n/a	Controll	0	104
+ses-03/nirs/sub-23_ses-03_task-session_nirs.snirf	n/a	Controll	0	105
+ses-04/nirs/sub-23_ses-04_task-session_nirs.snirf	n/a	AAT	1	106
+ses-05/nirs/sub-23_ses-05_task-session_nirs.snirf	n/a	Controll	0	107
+ses-06/nirs/sub-23_ses-06_task-session_nirs.snirf	n/a	AAT	1	108

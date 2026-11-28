@@ -1,0 +1,33 @@
+{
+  "Name": "Functional Near Infrared Spectroscopy_AAT_Healthy",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Karin Hediger",
+    "Rahel Marti"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/U57AK0",
+      "DOI": "doi:10.7910/DVN/U57AK0"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0274833"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Original authors / acquisition device",
+      "Description": "Regional oxygen saturation (rSO2) and hemoglobin index (HbI) as output by the cerebral oximeter, sheet 'raw data' of the source workbook."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 2 (claude-fnirs-intake2)",
+      "Description": "Format conversion of the per-sample rows of sheet 'raw data', grouped by session, to SNIRF; values unchanged."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study design was approved by the local ethics committee, Ethics Commission Northwest and Central Switzerland (Project ID 2017–00540), and by the Veterinary Office of the Canton of Basel-Stadt, Switzerland (No. 2713) and was registered at clinicaltrials.gov (NCT03341325)."
+  ]
+}
