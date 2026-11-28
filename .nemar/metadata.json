@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Karin Hediger": {
+      "orcid": "0000-0002-7202-4816",
+      "affiliations": [
+        {
+          "name": "Universität Basel"
+        }
+      ]
+    },
+    "Rahel Marti": {
+      "orcid": "0000-0002-9072-8905",
+      "affiliations": [
+        {
+          "name": "Universität Basel"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/U57AK0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0274833",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000550",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000550",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Functional Near Infrared Spectroscopy_AAT_Healthy",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Prefrontal cerebral oximetry recorded with two forehead sensors (one sample every 4 s) during therapy sessions with and without a dog. The dataset is a BIDS-NIRS (SNIRF) conversion of 119 recordings from 20 participants, providing regional oxygen saturation (rSO2) and hemoglobin index (HbI) with phase and marker events. It accompanies a controlled trial on the effects of contact with a dog on prefrontal brain activity.",
+  "methods_description": "Regional oxygen saturation and hemoglobin index were measured with a SenSmart Model X-100 cerebral oximeter (wavelengths 730, 760, 810 and 880 nm) at 0.25 Hz using two forehead sensors placed right and left of the midline. Source workbook rows were converted to SNIRF per session with values unchanged.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cerebral oximetry"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "animal-assisted therapy"
+    },
+    {
+      "term": "dog contact"
+    },
+    {
+      "term": "Oximetry",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010092"
+    }
+  ],
+  "source_hash": "899ac678df4bd56b286314ce73598a52f71a9f2721dcb49b14ca0ab9b2fb358c"
+}
