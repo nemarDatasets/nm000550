@@ -1,3 +1,9 @@
+1.0.1 2026-12-01
+  - Name in dataset_description.json (and README title) changed from the file-style source label to a plain-language title naming the measurement, conditions and cohort; Harvard Dataverse V1 citation (doi:10.7910/DVN/U57AK0) and CC0-1.0 terms preserved.
+  - README: documented the actual converted subset by count (20 participant folders, 119 SNIRF files; sub-25 has 5 of 6 recordings) distinguished from the source-study totals (21 adults, six sessions each).
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-11-28
   - Rows converted to SNIRF; values unchanged.
   - Time is built from the row order and the sampling rate stated in the paper ('measurements were recorded at a frequency of 0.25 Hz'); the source's time column is not used because, as exported, it advances 96 s per row and wraps at midnight.

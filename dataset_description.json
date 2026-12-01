@@ -1,7 +1,7 @@
 {
-  "Name": "Functional Near Infrared Spectroscopy_AAT_Healthy",
+  "Name": "Prefrontal fNIRS during live-dog and plush-animal interaction in healthy adults",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
