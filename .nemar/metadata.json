@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS during live-dog and plush-animal interaction in healthy adults",
-  "description": "Prefrontal cerebral oximetry recorded with two forehead sensors in healthy adults during therapy sessions with a live dog and with a plush animal as control. The dataset is a BIDS-NIRS (SNIRF) conversion of the source workbook and contains 119 recordings from 20 participants. It provides regional oxygen saturation (rSO2) and hemoglobin index channels sampled at 0.25 Hz, with phase and marker events.",
-  "methods_description": "Prefrontal rSO2 and hemoglobin index were measured with a SenSmart Model X-100 cerebral oximeter (wavelengths 730, 760, 810 and 880 nm) using two forehead sensors at 0.25 Hz. Participants completed sessions with a live dog (animal-assisted therapy) and with a plush animal as control. Rows of the source workbook were converted to SNIRF with values unchanged, and time was reconstructed from row order and the stated sampling rate.",
+  "title": "Functional Near Infrared Spectroscopy_AAT_Healthy",
+  "description": "Prefrontal cerebral oximetry recorded with two forehead sensors in healthy adults during therapy sessions with a live dog or a plush animal control. The dataset is a BIDS-NIRS (SNIRF) conversion of 119 recordings from 20 participants, containing regional oxygen saturation (StO2) and hemoglobin index channels sampled at 0.25 Hz. It accompanies a controlled trial of the effects of contact with a dog on prefrontal brain activity.",
+  "methods_description": "Regional cerebral oxygen saturation and hemoglobin index were measured with a SenSmart Model X-100 oximeter using two forehead sensors (730, 760, 810 and 880 nm; one sample every 4 s). Each participant completed up to six sessions (three with a live dog, three with a plush animal). Source rows were converted to SNIRF with values unchanged, and time was reconstructed from row order and the stated sampling rate.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,10 +26,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "cerebral oximetry"
     },
     {
       "term": "Prefrontal Cortex",
@@ -43,7 +43,7 @@
       "term": "human-animal interaction"
     },
     {
-      "term": "cerebral oximetry"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4a1c7d06404f11221de33687410d0305528b48c9ac2a5cf5486db392975dccf9"
+  "source_hash": "b875a59a151785e69d97e854c4895b0be61e09c47534b61b8c84ed396f926b74"
 }
