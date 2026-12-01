@@ -1,3 +1,7 @@
+1.0.2 2026-12-01
+  - Name in dataset_description.json (and README title) restored to the author deposit title 'Functional Near Infrared Spectroscopy_AAT_Healthy' per the 2026-12-01 review; the live-dog/plush-animal description and converted-subset documentation are kept in the README body, and the exact Harvard Dataverse V1 DOI 10.7910/DVN/U57AK0 is recorded in SourceDatasets alongside the article DOI in ReferencesAndLinks. CC0-1.0 preserved. No data file changed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-01
   - Name in dataset_description.json (and README title) changed from the file-style source label to a plain-language title naming the measurement, conditions and cohort; Harvard Dataverse V1 citation (doi:10.7910/DVN/U57AK0) and CC0-1.0 terms preserved.
   - README: documented the actual converted subset by count (20 participant folders, 119 SNIRF files; sub-25 has 5 of 6 recordings) distinguished from the source-study totals (21 adults, six sessions each).
