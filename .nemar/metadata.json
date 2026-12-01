@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional Near Infrared Spectroscopy_AAT_Healthy",
-  "description": "Prefrontal cerebral oximetry recorded with two forehead sensors in healthy adults during therapy sessions with a live dog or a plush animal control. The dataset is a BIDS-NIRS (SNIRF) conversion of 119 recordings from 20 participants, containing regional oxygen saturation (StO2) and hemoglobin index channels sampled at 0.25 Hz. It accompanies a controlled trial of the effects of contact with a dog on prefrontal brain activity.",
-  "methods_description": "Regional cerebral oxygen saturation and hemoglobin index were measured with a SenSmart Model X-100 oximeter using two forehead sensors (730, 760, 810 and 880 nm; one sample every 4 s). Each participant completed up to six sessions (three with a live dog, three with a plush animal). Source rows were converted to SNIRF with values unchanged, and time was reconstructed from row order and the stated sampling rate.",
+  "description": "Prefrontal cerebral oximetry recorded with two forehead sensors (one sample every 4 s) during therapy sessions with a live dog or a plush animal control in healthy adults. The BIDS-NIRS conversion holds 119 SNIRF recordings from 20 participants, with regional oxygen saturation (StO2) and hemoglobin index channels. It is a derivative of the original Harvard Dataverse deposit.",
+  "methods_description": "Data were acquired with a SenSmart Model X-100 cerebral oximeter (wavelengths 730, 760, 810 and 880 nm) at 0.25 Hz using two forehead sensors placed right and left of the midline. Each recording corresponds to one session of animal-assisted therapy (live dog) or a control condition (plush animal). Rows were converted to SNIRF with values unchanged, and time was reconstructed from row order and the stated sampling rate.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,15 +26,13 @@
   },
   "keywords": [
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "fNIRS"
     },
     {
       "term": "cerebral oximetry"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "animal-assisted therapy"
@@ -43,7 +41,7 @@
       "term": "human-animal interaction"
     },
     {
-      "term": "SNIRF"
+      "term": "oxygen saturation"
     }
   ],
   "related_identifiers": [
@@ -75,9 +73,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b875a59a151785e69d97e854c4895b0be61e09c47534b61b8c84ed396f926b74"
+  "source_hash": "19f75aec8608c5e864b0caacdadbb75731a5cdb294787097a0114b2f4df9eb91"
 }
